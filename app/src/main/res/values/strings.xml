@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Kitap Okuma Listesi</string>
+    <string name="app_title">Kitap Okuma Listesi (MVVM)</string>
+    <string name="add_book_header">Yeni Kitap Ekle</string>
+    <string name="book_title_hint">Kitap Başlığı (Zorunlu)</string>
+    <string name="book_author_hint">Yazar Adı</string>
+    <string name="add_button_text">Kitap Ekle</string>
+    <string name="filter_all">Tümü</string>
+    <string name="filter_read">Okunanlar</string>
+    <string name="filter_unread">Okunacaklar</string>
+    <string name="status_read">Okundu</string>
+    <string name="status_unread">Okunacak</string>
+    <string name="empty_list_message">Gösterilecek kitap bulunamadı.</string>
+    <string name="read_counter_format">Toplam Okunan: %1$d / %2$d kitap</string>
+</resources>
